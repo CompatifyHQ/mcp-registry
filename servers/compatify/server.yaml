@@ -1,0 +1,23 @@
+name: compatify
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: ecommerce
+  tags:
+    - ecommerce
+    - shopping
+    - product-data
+    - compatibility
+    - remote
+about:
+  title: Compatify
+  description: "Checks whether an accessory, part or refill works with a device or appliance: chargers, cases, ink, filters, coffee pods, mounts and more. Every confirmed answer names the source it was checked against. If it can't confirm a match, it says so."
+  icon: https://raw.githubusercontent.com/CompatifyIO/compatify-plugin/main/assets/logo.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.compatify.io/mcp
+oauth:
+  - provider: compatify
+    secret: compatify.personal_access_token
+    env: COMPATIFY_PERSONAL_ACCESS_TOKEN
